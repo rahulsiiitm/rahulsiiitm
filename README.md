@@ -35,7 +35,7 @@ Hi!! I'm Rahul and this section is written by me personally😂, am a final-year
 
 <img src="assets-shrine/h-now.svg" width="100%" alt="Chapter Two: Now" />
 
-<img src="assets-shrine/missions.svg" width="100%" alt="Kaggle, Placements + DSA, Sutra, VidChain" />
+<img src="assets-shrine/missions.svg" width="100%" alt="Solar system of my work: Magic Hour, IIT Roorkee, VidChain, AgriHive, AliveHire, Inter IIT, NER Hackathon, PuneAgri, Vyoma" />
 
 <img src="assets-shrine/divider.svg" width="100%" alt="" />
 
